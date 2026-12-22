@@ -4,7 +4,7 @@
 
 PhysInteract-1000 is a benchmark of 1,000+ real world human-object interaction sequences built to evaluate whether a model understands physical dynamics rather than just visual appearance.
 
-## What is in the release
+## What to expect in the release
 
 - 1,000+ interaction episodes across everyday and workshop objects
 - Actions include grasping, pushing, sliding, stacking, lifting, pouring, assembly, recovery after failure etc.
